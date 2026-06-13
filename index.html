@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stitch — the row counter that counts from your lock screen</title>
+  <meta name="description" content="The fastest knitting & crochet row counter. Count from your lock screen or Apple Watch, get smart repeat reminders, and keep a journal of every WIP." />
+  <style>
+    :root {
+      --bg: #fbf7f1;
+      --fg: #2c2521;
+      --muted: #8c8076;
+      --accent: #c24470;
+      --card: #ffffff;
+      --border: #ebe3d8;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--fg);
+      display: flex; flex-direction: column; min-height: 100vh;
+    }
+    main { flex: 1; max-width: 640px; margin: 0 auto; padding: 96px 24px 64px; text-align: center; }
+    .icon {
+      width: 96px; height: 96px; border-radius: 22px; background: var(--accent);
+      margin: 0 auto 28px; display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 44px; font-weight: 700;
+    }
+    h1 { font-size: 40px; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .tagline { font-size: 19px; color: var(--muted); line-height: 1.5; margin-bottom: 36px; }
+    .store-badge {
+      display: inline-block; background: #000; color: #fff; text-decoration: none;
+      padding: 14px 28px; border-radius: 14px; font-size: 16px; font-weight: 600;
+    }
+    .features {
+      margin-top: 64px; display: grid; gap: 16px; text-align: left;
+    }
+    .feature {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px;
+    }
+    .feature h3 { font-size: 16px; margin-bottom: 4px; }
+    .feature p { font-size: 14px; color: var(--muted); line-height: 1.5; }
+    footer {
+      border-top: 1px solid var(--border); padding: 24px; text-align: center;
+      font-size: 13px; color: var(--muted);
+    }
+    footer a { color: var(--muted); margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="icon">S</div>
+    <h1>Stitch</h1>
+    <p class="tagline">The fastest row counter for knitting &amp; crochet — count from your lock
+    screen or your wrist, and never lose your place again.</p>
+    <!-- TODO: replace # with the App Store URL once live -->
+    <a class="store-badge" href="#">Download on the App Store</a>
+
+    <div class="features">
+      <div class="feature">
+        <h3>Count without unlocking</h3>
+        <p>Tap +1 from an interactive lock-screen Live Activity, a Home Screen widget, or your
+        Apple Watch — hands full of yarn, phone stays locked.</p>
+      </div>
+      <div class="feature">
+        <h3>Repeat counters that think for you</h3>
+        <p>Set "increase every 4th row" and Stitch announces it at the right row and auto-advances
+        your repeat counter. No more sticky notes on the couch.</p>
+      </div>
+      <div class="feature">
+        <h3>A cozy journal for every WIP</h3>
+        <p>Track each project with photos, pattern, yarn and needles — plus a yarn &amp; needle stash
+        so you never double-buy at the yarn store. All on your device.</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <a href="privacy/">Privacy</a> · <a href="terms/">Terms</a> · <a href="support/">Support</a>
+    <p style="margin-top:8px">© 2026 Stitch</p>
+  </footer>
+</body>
+</html>
